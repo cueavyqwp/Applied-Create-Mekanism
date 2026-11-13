@@ -39,7 +39,7 @@ ServerEvents.recipes(event => {
         tick_time: 2,
         requirements: [
             { type: "mekanism:chemical", io: "input", id: "mekanism:steam", amount: 2000 },
-            { type: "create:stress", io: "output", rpm: 128, stress: 256 }
+            { type: "create:stress", io: "output", rpm: 128, stress: 512 }
         ]
     }).id("kjs/mmcr/steam_to_stress")
 })

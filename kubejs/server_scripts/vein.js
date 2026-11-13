@@ -120,16 +120,26 @@ const veinData = [{
 }
 ]
 
+// 用方块id的哈希作为种子
+function fnv1a16(str) {
+    let hash = 0x811c9dc5;
+    for (let i = 0; i < str.length; i++) {
+        hash ^= str.charCodeAt(i);
+        hash = Math.imul(hash, 0x01000193);
+    }
+    hash >>>= 0;
+    // 高16位 XOR 低16位，混合熵
+    return ((hash >>> 16) ^ (hash & 0xffff)) & 0xffff;
+}
+
 ServerEvents.recipes(event => {
     // 移除原有配方
     event.remove({ mod: "createoreexcavation" })
     event.remove({ output: "createoreexcavation:netherite_drill" })
-    let seed = 0
     veinData.forEach(data => {
         data["output"].forEach(output => {
-            seed += 4
             let veinID = `kubejs:vein/${output.split(":")[1]}`
-            event.recipes.createoreexcavation.vein(`{ "translate": "block.${output.replace(':', '.')}", "color": "aqua" }`, output).placement(data["avg"], data["min"], seed).alwaysInfinite().biomeWhitelist(data["biome"]).id(veinID)
+            event.recipes.createoreexcavation.vein(`{ "translate": "block.${output.replace(':', '.')}", "color": "aqua" }`, output).placement(data["avg"], data["min"], fnv1a16(output)).alwaysInfinite().biomeWhitelist(data["biome"]).id(veinID)
             let obj = event.recipes.createoreexcavation.drilling(output, veinID, data["tick"]).stress(data["stress"]).id(`kjs/drilling/${output.split(":")[1]}`)
             if (data["drill"] != null) {
                 obj = obj.drill(data["drill"])

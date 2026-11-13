@@ -7,7 +7,8 @@
     },
     {
         "matchItems": [
-            "immersiveengineering:ingot_steel"
+            "immersiveengineering:ingot_steel",
+            "createbigcannons:steel_ingot"
         ],
         "resultItems": "mekanism:ingot_steel"
     },
