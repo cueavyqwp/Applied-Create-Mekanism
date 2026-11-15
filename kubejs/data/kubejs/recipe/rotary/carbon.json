@@ -10,10 +10,10 @@
     },
     "fluid_input": {
         "amount": 1,
-        "fluid": "kubejs:chemical/carbon"
+        "fluid": "kubejs:fluid/carbon"
     },
     "fluid_output": {
         "amount": 1,
-        "id": "kubejs:chemical/carbon"
+        "id": "kubejs:fluid/carbon"
     }
 }

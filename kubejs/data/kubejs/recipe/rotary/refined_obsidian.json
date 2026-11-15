@@ -10,10 +10,10 @@
     },
     "fluid_input": {
         "amount": 1,
-        "fluid": "kubejs:chemical/refined_obsidian"
+        "fluid": "kubejs:fluid/refined_obsidian"
     },
     "fluid_output": {
         "amount": 1,
-        "id": "kubejs:chemical/refined_obsidian"
+        "id": "kubejs:fluid/refined_obsidian"
     }
 }

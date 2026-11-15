@@ -10,10 +10,10 @@
     },
     "fluid_input": {
         "amount": 1,
-        "fluid": "kubejs:chemical/gold"
+        "fluid": "kubejs:fluid/gold"
     },
     "fluid_output": {
         "amount": 1,
-        "id": "kubejs:chemical/gold"
+        "id": "kubejs:fluid/gold"
     }
 }

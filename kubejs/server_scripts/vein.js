@@ -43,7 +43,7 @@ const veinData = [{
     "avg": 128,
     "min": 16,
     "tick": 800,
-    "fluid": Fluid.of("kubejs:chemical/redstone", 160),
+    "fluid": Fluid.of("kubejs:fluid/redstone", 160),
     "drill": "createoreexcavation:diamond_drill"
 },
 {
@@ -55,7 +55,7 @@ const veinData = [{
     "avg": 128,
     "min": 16,
     "tick": 800,
-    "fluid": Fluid.of("kubejs:chemical/redstone", 160),
+    "fluid": Fluid.of("kubejs:fluid/redstone", 160),
     "drill": "createoreexcavation:diamond_drill"
 },
 {
@@ -67,7 +67,7 @@ const veinData = [{
     "avg": 128,
     "min": 16,
     "tick": 800,
-    "fluid": Fluid.of("kubejs:chemical/redstone", 160),
+    "fluid": Fluid.of("kubejs:fluid/redstone", 160),
     "drill": "createoreexcavation:diamond_drill"
 },
 {
@@ -79,7 +79,7 @@ const veinData = [{
     "avg": 128,
     "min": 32,
     "tick": 1000,
-    "fluid": Fluid.of("kubejs:chemical/gold", 320),
+    "fluid": Fluid.of("kubejs:fluid/gold", 320),
     "drill": "createoreexcavation:netherite_drill"
 },
 {
@@ -91,7 +91,7 @@ const veinData = [{
     "avg": 256,
     "min": 32,
     "tick": 1600,
-    "fluid": Fluid.of("kubejs:chemical/refined_obsidian", 320),
+    "fluid": Fluid.of("kubejs:fluid/refined_obsidian", 320),
     "drill": "createoreexcavation:netherite_drill"
 },
 {
@@ -103,7 +103,7 @@ const veinData = [{
     "avg": 256,
     "min": 32,
     "tick": 1600,
-    "fluid": Fluid.of("kubejs:chemical/refined_obsidian", 320),
+    "fluid": Fluid.of("kubejs:fluid/refined_obsidian", 320),
     "drill": "createoreexcavation:netherite_drill"
 },
 {
@@ -115,7 +115,7 @@ const veinData = [{
     "avg": 256,
     "min": 32,
     "tick": 3200,
-    "fluid": Fluid.of("kubejs:chemical/refined_obsidian", 320),
+    "fluid": Fluid.of("kubejs:fluid/refined_obsidian", 320),
     "drill": "createoreexcavation:netherite_drill"
 }
 ]

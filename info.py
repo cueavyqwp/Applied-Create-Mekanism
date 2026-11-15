@@ -10,7 +10,7 @@ dist_server: str = f"{id}-{version}-server.zip"
 
 version_mc: str = "1.21.1"
 loader: typing.Literal["forge", "neoforge", "fabric-loader"] = "neoforge"
-loader_version = "21.1.265"
+loader_version = "21.1.266"
 
 files_append: list[dict[str, typing.Any]] = [
     {

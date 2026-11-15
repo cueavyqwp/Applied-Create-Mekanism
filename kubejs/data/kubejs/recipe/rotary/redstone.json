@@ -10,10 +10,10 @@
     },
     "fluid_input": {
         "amount": 1,
-        "fluid": "kubejs:chemical/redstone"
+        "fluid": "kubejs:fluid/redstone"
     },
     "fluid_output": {
         "amount": 1,
-        "id": "kubejs:chemical/redstone"
+        "id": "kubejs:fluid/redstone"
     }
 }

@@ -231,6 +231,11 @@ ServerEvents.recipes(event => {
     event.shapeless("simulated:creative_physics_staff", ["create_aeronautics_toolgun:creative_magnetic_gun"]).id("kjs/creative_magnetic_gun_to_creative_physics_staff")
     // ECO无限沙子资源存储矩阵
     event.shapeless("neoecoae:eco_infinite_sand_cell", ["neoecoae:eco_infinite_item_cell", "mekanism:ultimate_crushing_factory"]).id("kjs/eco_infinite_sand_cell")
+    // 氮相关
+    event.recipes.mekanism.chemical_infusing("2x kubejs:chemical/nitrogen_dioxide", "2x kubejs:chemical/nitrogen_monoxide", "1x mekanism:oxygen").id("kjs/nitrogen_dioxide")
+    event.recipes.mekanism.chemical_infusing("2x kubejs:chemical/nitrogen_monoxide", "1x kubejs:chemical/nitrogen", "1x mekanism:oxygen").id("kjs/nitrogen_monoxide")
+    event.recipes.mekanism.chemical_infusing("1x kubejs:chemical/nitric_acid", "1x kubejs:chemical/nitrogen_dioxide", "1x mekanism:steam").id("kjs/nitric_acid")
+    event.recipes.mekanism.chemical_infusing("4x kubejs:chemical/aqua_regia", "1x kubejs:chemical/nitric_acid", "3x mekanism:hydrogen_chloride").id("kjs/aqua_regia")
 })
 
 ItemEvents.crafted(event => {

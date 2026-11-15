@@ -19,17 +19,17 @@
             "fileSize": 270853
         },
         {
-            "path": "mods/architectury-13.0.11-neoforge.jar",
+            "path": "mods/architectury-13.0.12-neoforge.jar",
             "hashes": {
-                "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
-                "sha512": "d9f7c3bb8162577dfb461ffdf04bd6a3563c7586934a0e2a744c14421beffb8286f0d88d4c758317003f20f99fe8072a39b9d675af061e036970d36db36027f0"
+                "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+                "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/8492/726/architectury-13.0.11-neoforge.jar",
-                "https://edge.forgecdn.net/files/8492/726/architectury-13.0.11-neoforge.jar",
-                "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar"
+                "https://mediafilez.forgecdn.net/files/9608/861/architectury-13.0.12-neoforge.jar",
+                "https://edge.forgecdn.net/files/9608/861/architectury-13.0.12-neoforge.jar",
+                "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
             ],
-            "fileSize": 584734
+            "fileSize": 584731
         },
         {
             "path": "mods/athena-neoforge-1.21.1-4.0.6.jar",
@@ -84,17 +84,17 @@
             "fileSize": 2433531
         },
         {
-            "path": "mods/bits_n_tracks-3.0.1.jar",
+            "path": "mods/bits_n_tracks-3.0.3.jar",
             "hashes": {
-                "sha1": "d4f31bb8bdcf427a3a2f84b1679c754b4615865c",
-                "sha512": "6969f9d4062ecf89b999c19127eafade7b88bdb82eb0481bf69babffadbc7465d76844a3c91e3308ef89367e97ffeb93bea3b98a6930b6aabe4ff5165c285a2e"
+                "sha1": "79ab56017484f00877ef941a692379bf9b01f0ee",
+                "sha512": "a0c67782bb86dafb5b49485383687b4aed9c535f801ab4ee39a0a16edb5d81a6ecb76dc01017121d2597528dd53926d0fce229674260a0e12c5ae044c1e92432"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9334/778/bits_n_tracks-3.0.1.jar",
-                "https://edge.forgecdn.net/files/9334/778/bits_n_tracks-3.0.1.jar",
-                "https://cdn.modrinth.com/data/g9koB07q/versions/w8rhvpAa/bits_n_tracks-3.0.1.jar"
+                "https://mediafilez.forgecdn.net/files/9566/276/bits_n_tracks-3.0.3.jar",
+                "https://edge.forgecdn.net/files/9566/276/bits_n_tracks-3.0.3.jar",
+                "https://cdn.modrinth.com/data/g9koB07q/versions/u76G5vP1/bits_n_tracks-3.0.3.jar"
             ],
-            "fileSize": 1205162
+            "fileSize": 1264302
         },
         {
             "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
@@ -173,17 +173,17 @@
             "fileSize": 1538382
         },
         {
-            "path": "mods/collective-1.21.1-8.83.jar",
+            "path": "mods/collective-1.21.1-8.86.jar",
             "hashes": {
-                "sha1": "70912f2fcdbbefbe6b0b9edbc456e6605f82ddbb",
-                "sha512": "d383b5ba07e9272a9c08105c8e81e196e309b72e52d0c980cc8f65fe5f322052907512b56f9113b09d1c3964e356afa64ed9c9accb49349bedab65e20615493e"
+                "sha1": "91f6a5c0ea671349b710a34810160abfb5dcc4c0",
+                "sha512": "b741915a3952bfb1f83ff74a3aee84128fb0d09b8e75ff836b1820c1b2d221fd5cf4bfa91146afee02468f6a7010cf5ae2b8f64746a6fc7bfa1e27b0abc4f99a"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9490/156/collective-1.21.1-8.83.jar",
-                "https://edge.forgecdn.net/files/9490/156/collective-1.21.1-8.83.jar",
-                "https://cdn.modrinth.com/data/e0M1UDsY/versions/PavxlsaQ/collective-1.21.1-8.83.jar"
+                "https://mediafilez.forgecdn.net/files/9548/438/collective-1.21.1-8.86.jar",
+                "https://edge.forgecdn.net/files/9548/438/collective-1.21.1-8.86.jar",
+                "https://cdn.modrinth.com/data/e0M1UDsY/versions/ry7LvdEb/collective-1.21.1-8.86.jar"
             ],
-            "fileSize": 1505898
+            "fileSize": 1633821
         },
         {
             "path": "mods/colorwheel-neoforge-1.3.2+mc1.21.1.jar",
@@ -427,17 +427,17 @@
             "fileSize": 956798
         },
         {
-            "path": "mods/JAOPCA-1.21.1-5.0.14.23.jar",
+            "path": "mods/JAOPCA-1.21.1-5.0.15.25.jar",
             "hashes": {
-                "sha1": "912b36e4ca9efa7ed542e9dffb0b4bb188d5b83e",
-                "sha512": "1ee14e1c0ab1aefa2234d1f7c502c8ee567c4cebfcb75a260c24e7ebc91759129be0a54c18b299c431abb4e1f5de6e0703f59222b249fc64e0d282de1aa33c8d"
+                "sha1": "0de45e02ca6b0ccd4953c7077d8383e695a9dd46",
+                "sha512": "8c5547671f7440b67a1386c824846b8b332f6b0fc3b3f5e795f982fdfae488d882ae8d6d6b36f411a57a7aea244fd28cc63e29e3d6008e4de4e7e8b37818027f"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/8809/878/JAOPCA-1.21.1-5.0.14.23.jar",
-                "https://edge.forgecdn.net/files/8809/878/JAOPCA-1.21.1-5.0.14.23.jar",
-                "https://cdn.modrinth.com/data/P48mHi2j/versions/8rn9Okkd/JAOPCA-1.21.1-5.0.14.23.jar"
+                "https://mediafilez.forgecdn.net/files/9605/510/JAOPCA-1.21.1-5.0.15.25.jar",
+                "https://edge.forgecdn.net/files/9605/510/JAOPCA-1.21.1-5.0.15.25.jar",
+                "https://cdn.modrinth.com/data/P48mHi2j/versions/uOcaf7z7/JAOPCA-1.21.1-5.0.15.25.jar"
             ],
-            "fileSize": 1052862
+            "fileSize": 1084904
         },
         {
             "path": "mods/jupiter-2.3.7-1.21.1-neoforge.jar",
@@ -510,15 +510,17 @@
             "fileSize": 54320
         },
         {
-            "path": "mods/ldlib2-neoforge-1.21.1-2.2.46-all.jar",
+            "path": "mods/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar",
             "hashes": {
-                "sha1": "e0d8fd9ec3f43ce2d0ac3f3f412176f18da0143b",
-                "sha512": "278e788f41691f9659b793203e12b3ffbb18f5a048170a04e815f2f31ec42c415363a30a789b2e68269ec0d62316c6cab748219109529071b73db4c799586a64"
+                "sha1": "29c1702f4e63096207aaff2481d8f4ae188c34a0",
+                "sha512": "bbd71923a985b9b31aa97db34dbc62e2d1819232bc58bb23d92c338b9072bd44ac1ee72d6b7c72f945b5a7eb9af2f67295b86b0eceffbc976a7ba980dcc4fdb3"
             },
             "downloads": [
-                "https://cdn.modrinth.com/data/B1CBVXHX/versions/kbxM5tyf/ldlib2-neoforge-1.21.1-2.2.46-all.jar"
+                "https://mediafilez.forgecdn.net/files/9495/128/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar",
+                "https://edge.forgecdn.net/files/9495/128/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar",
+                "https://cdn.modrinth.com/data/B1CBVXHX/versions/Zrj8M2XK/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar"
             ],
-            "fileSize": 8019159
+            "fileSize": 8019175
         },
         {
             "path": "mods/lightspeed-1.21.1-2.0.5+hotfix.jar",
@@ -573,54 +575,54 @@
             "fileSize": 157169
         },
         {
-            "path": "mods/mmcr-neoforge-mc1.21.1-0.1.6+dev-7f98b6db.jar",
+            "path": "mods/mmcr-neoforge-mc1.21.1-0.1.7.jar",
             "hashes": {
-                "sha1": "d2fd4125dd4943616060fb84d3abe0f39156c6c9",
-                "sha512": "e7bcd72eab81e15eb184364dbadc8915754d8dd4ab9afd73eb3aa1e0bdd47e329a73b7ccb45fabdf0177ae48997143404be14318a46074372e9d5e7ef47165b4"
+                "sha1": "d2ab822db67eecd73c9da6a3c5e50ab8f25f4bbc",
+                "sha512": "303cfda88da265073122edb8948991160396f921913c9429d054fbe22ada87e63f8ff3f72950ddbc280d6fda0815cd6ddd81a51a4c549c56f80d38bf6d1a1c3e"
             },
             "downloads": [
-                "https://cdn.modrinth.com/data/bUctkb7B/versions/jZ3TMl7Y/mmcr-neoforge-mc1.21.1-0.1.6%2Bdev-7f98b6db.jar"
+                "https://cdn.modrinth.com/data/bUctkb7B/versions/qWUuvow7/mmcr-neoforge-mc1.21.1-0.1.7.jar"
             ],
-            "fileSize": 5255014
+            "fileSize": 5261075
         },
         {
-            "path": "mods/moonlight-1.21.1-3.8.2-neoforge.jar",
+            "path": "mods/moonlight-1.21.1-3.8.3-neoforge.jar",
             "hashes": {
-                "sha1": "dc647f8c076592247c96cdca4cbcbdfdd5340b2a",
-                "sha512": "5f302a14dda26af113bb8397888c24af60e39f765680e50897d9594c05688a2e8e31c33df167a4317f3ef59a02c01a7a9d4878bb858128bf7ce11871cc4e2064"
+                "sha1": "046821d548a1269164c792bab46d55798085c285",
+                "sha512": "7b6479af8052419080bb1f5d28742daeef38a62bf33f2b47b70a1dafb01a06afd485cbc22e9f95c210e72b62364b96f539257dc8e03f5631a586ee9c4b5121bf"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9458/248/moonlight-1.21.1-3.8.2-neoforge.jar",
-                "https://edge.forgecdn.net/files/9458/248/moonlight-1.21.1-3.8.2-neoforge.jar",
-                "https://cdn.modrinth.com/data/twkfQtEc/versions/drG7quQp/moonlight-1.21.1-3.8.2-neoforge.jar"
+                "https://mediafilez.forgecdn.net/files/9519/534/moonlight-1.21.1-3.8.3-neoforge.jar",
+                "https://edge.forgecdn.net/files/9519/534/moonlight-1.21.1-3.8.3-neoforge.jar",
+                "https://cdn.modrinth.com/data/twkfQtEc/versions/yBea1yLM/moonlight-1.21.1-3.8.3-neoforge.jar"
             ],
-            "fileSize": 2328918
+            "fileSize": 2327347
         },
         {
-            "path": "mods/neoecoae-21.2.15.jar",
+            "path": "mods/neoecoae-21.2.17.jar",
             "hashes": {
-                "sha1": "5507dd707ad57c7ee15873cb82d2e87ab5a9953b",
-                "sha512": "c2b781e13fa4c788dfc633f8a4dc28433f4d7aeb69848966a00d370a874f1f6855bd0dfa7ab5e87bd4be110bd005c299bd59bef5fe23a39c3e2d8a4a7a3186ae"
+                "sha1": "684a240a4ea161ff59ab8ce90dbba5646b78f88a",
+                "sha512": "0402692f5648deeb9fcda09242a797e839256aafd5a5911e4018b64ddbfc66e36f717c17731de26e155d50077a50a4ca821640342e5786e57a4ef48c21cc7ce7"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9455/87/neoecoae-21.2.15.jar",
-                "https://edge.forgecdn.net/files/9455/87/neoecoae-21.2.15.jar",
-                "https://cdn.modrinth.com/data/udZtKfzP/versions/c26NIHTF/neoecoae-21.2.15.jar"
+                "https://mediafilez.forgecdn.net/files/9574/998/neoecoae-21.2.17.jar",
+                "https://edge.forgecdn.net/files/9574/998/neoecoae-21.2.17.jar",
+                "https://cdn.modrinth.com/data/udZtKfzP/versions/pwZ1AjYW/neoecoae-21.2.17.jar"
             ],
-            "fileSize": 7271865
+            "fileSize": 7578879
         },
         {
             "path": "mods/nerb-neoforge-0.6+1.21.1.jar",
             "hashes": {
-                "sha1": "85aa00bbd6e13605d261c9919c710e4dfc597561",
-                "sha512": "11162726ba153c5ad4b92da1bd40caac576024c25ccb5b2ae6657b40f67d45cd9d7c864b77514d3fa03bc09b187b2aefc211584411cf56d1a462d8d8296c442e"
+                "sha1": "6996908a02219a3d189606eae369060f39d3deda",
+                "sha512": "5a743ecb42bce83e473f85b8765c832e79fb77999f167b651f649cdff8b7849c39647b95cdfcd829ac320c6cf41cfa6fcfc73bbf1a4818280c281b880f5a6f8c"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9478/855/nerb-neoforge-0.6-1.21.1.jar",
-                "https://edge.forgecdn.net/files/9478/855/nerb-neoforge-0.6-1.21.1.jar",
-                "https://cdn.modrinth.com/data/bQh7xzFq/versions/VtYxePQ0/nerb-neoforge-0.6%2B1.21.1.jar"
+                "https://mediafilez.forgecdn.net/files/9565/202/nerb-neoforge-0.6.2-1.21.1.jar",
+                "https://edge.forgecdn.net/files/9565/202/nerb-neoforge-0.6.2-1.21.1.jar",
+                "https://cdn.modrinth.com/data/bQh7xzFq/versions/JxnUIrYz/nerb-neoforge-0.6.2%2B1.21.1.jar"
             ],
-            "fileSize": 35471
+            "fileSize": 49982
         },
         {
             "path": "mods/nieih-1.21.1-neoforge-3.0.0+build.1.jar",
@@ -649,15 +651,15 @@
         {
             "path": "mods/OctoLib-NEOFORGE-0.6.3+1.21.jar",
             "hashes": {
-                "sha1": "df7ded04b794d2d61dbb8e54e34527624c0cc1aa",
-                "sha512": "1c054eda91af17b67fa4f21b5c92f7797e107d05a93c9f25942f4c623bbbdd4d4531ca00d2ce7fa62db801b2bd4d406fef111f8c193fa5624777d176c1a5473e"
+                "sha1": "8d6fb9f6702dbba1e6143ac36c571f54c981b005",
+                "sha512": "aa458c9d11d0c928a73906522a34e0657b790675b9e07f0c0f2791f49ddd1560477ec790c763e7d5572294275bd11f30f8275e113ef11c960f97d30fb06e602a"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9478/818/OctoLib-NEOFORGE-0.6.3-1.21.jar",
-                "https://edge.forgecdn.net/files/9478/818/OctoLib-NEOFORGE-0.6.3-1.21.jar",
-                "https://cdn.modrinth.com/data/RH2KUdKJ/versions/5W0Tr3KB/OctoLib-NEOFORGE-0.6.3%2B1.21.jar"
+                "https://mediafilez.forgecdn.net/files/9588/915/OctoLib-NEOFORGE-0.6.3.2-1.21.jar",
+                "https://edge.forgecdn.net/files/9588/915/OctoLib-NEOFORGE-0.6.3.2-1.21.jar",
+                "https://cdn.modrinth.com/data/RH2KUdKJ/versions/bhZqwctG/OctoLib-NEOFORGE-0.6.3.2%2B1.21.jar"
             ],
-            "fileSize": 544385
+            "fileSize": 545732
         },
         {
             "path": "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
@@ -938,19 +940,6 @@
             "fileSize": 1704774
         },
         {
-            "path": "mods/tacz_aero_compat-1.8.0.jar",
-            "hashes": {
-                "sha1": "119204f6baf382da70903db2c16d7ddde4adbe69",
-                "sha512": "b0f33ea2a7c85d00e5c973b7e3433db33d2283ad4005f67e0d7c9f9f87aa5fdbec755d5049ce669644501e3e22e41b1700c6dc5d69f5a71780846d2ce17cc923"
-            },
-            "downloads": [
-                "https://mediafilez.forgecdn.net/files/8195/668/tacz_aero_compat-1.8.0.jar",
-                "https://edge.forgecdn.net/files/8195/668/tacz_aero_compat-1.8.0.jar",
-                "https://cdn.modrinth.com/data/jgOzA8I4/versions/maK19KHR/tacz_aero_compat-1.8.0.jar"
-            ],
-            "fileSize": 263901
-        },
-        {
             "path": "mods/towed-1.2.0.jar",
             "hashes": {
                 "sha1": "d6519f68d4fd12dd08f2a67dab03b32a661a1902",
@@ -1146,17 +1135,17 @@
             "fileSize": 172671
         },
         {
-            "path": "mods/youkaishomecoming-4.2.16.jar",
+            "path": "mods/youkaishomecoming-4.2.17.jar",
             "hashes": {
-                "sha1": "fbfe9be2198e0984e097a176659e9af220209d6e",
-                "sha512": "26f47373d454ee6a0b0f2e99ffd6558df778e30376007552750481dc685eb13f5d207b24f6bdcf1b95a0958c557941ba80edd9eb7cd908bfb03774c86c6b0b77"
+                "sha1": "99dcd57b21fd1696d15cf8e0a1259b4788fefc51",
+                "sha512": "5f2067c24ff6561283899ef6804d508f16db2a490a147325157925888f5b0533fed6bb997ca4f2a7107e6ec0d004ff5cd4eb2f1fbc9d201f43a3e1771a92071e"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9294/363/youkaishomecoming-4.2.16.jar",
-                "https://edge.forgecdn.net/files/9294/363/youkaishomecoming-4.2.16.jar",
-                "https://cdn.modrinth.com/data/gjywHTJ3/versions/4li1tQxK/youkaishomecoming-4.2.16.jar"
+                "https://mediafilez.forgecdn.net/files/9588/547/youkaishomecoming-4.2.17.jar",
+                "https://edge.forgecdn.net/files/9588/547/youkaishomecoming-4.2.17.jar",
+                "https://cdn.modrinth.com/data/gjywHTJ3/versions/w6MRJ8k0/youkaishomecoming-4.2.17.jar"
             ],
-            "fileSize": 10060739
+            "fileSize": 10094233
         },
         {
             "path": "mods/cherishedworlds-neoforge-10.1.1+1.21.1.jar",
@@ -1172,15 +1161,15 @@
             "fileSize": 61728
         },
         {
-            "path": "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar",
+            "path": "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
             "hashes": {
-                "sha1": "f122f84f329793675b2625d51b77f990d7de3579",
-                "sha512": "93e83dd690b91d610be29451b34836c9daa7e08bd952f88ffa07c62d8774bbaac2ff0c6768d2cbf1b14f47d0b86f98cef9fd341e0d29bd37207eaf4aa2abea63"
+                "sha1": "75671869d5991e7fbeed77f0549501d1368d6f44",
+                "sha512": "c1818837b0e43f67fa4cd2cfffc2d57c17e579b405b215dd627e3ea68d0c000b56a79614cd41f20451ea7a687e9e9de66afe871f0b9bcec680699445ea0d9fa3"
             },
             "downloads": [
-                "https://cdn.modrinth.com/data/NNAgCjsB/versions/eieYbWYb/entityculling-neoforge-1.11.3-mc1.21.1.jar"
+                "https://cdn.modrinth.com/data/NNAgCjsB/versions/DDaDZQ47/entityculling-neoforge-1.12.1-mc1.21.1.jar"
             ],
-            "fileSize": 1510075
+            "fileSize": 1523607
         },
         {
             "path": "mods/PackagedAuto-1.21.1-4.0.8.21.jar",
@@ -1248,17 +1237,17 @@
             "fileSize": 646777
         },
         {
-            "path": "mods/appliedenergistics2-19.2.18.jar",
+            "path": "mods/appliedenergistics2-19.2.19.jar",
             "hashes": {
-                "sha1": "bcd04bc7f181b2ffa314625f284c8eca6fee7fe4",
-                "sha512": "39bc4cf733a4321631e2637a1a6dfd3527135fdac1b572534e6fd1f9eab7a6dd92d56c5fa066263c95149c9b20cabdd1fd3dff80bea515381b1d2d754cad26c3"
+                "sha1": "aa28d9d98d400fa9a191456bb14a433a3a2f6bfc",
+                "sha512": "36385eb9c41e1b1eb4632cac297f9b5560f9d56c061622e99ea2e1fb74f6ff3b9ad09d9e332547d30a3c7559fd4444ee9536a6e1ae12af57c8a8826932a09b29"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/8992/605/appliedenergistics2-19.2.18.jar",
-                "https://edge.forgecdn.net/files/8992/605/appliedenergistics2-19.2.18.jar",
-                "https://cdn.modrinth.com/data/XxWD5pD3/versions/KDnFUmMm/appliedenergistics2-19.2.18.jar"
+                "https://mediafilez.forgecdn.net/files/9519/988/appliedenergistics2-19.2.19.jar",
+                "https://edge.forgecdn.net/files/9519/988/appliedenergistics2-19.2.19.jar",
+                "https://cdn.modrinth.com/data/XxWD5pD3/versions/DxZ2waV0/appliedenergistics2-19.2.19.jar"
             ],
-            "fileSize": 8236552
+            "fileSize": 8238387
         },
         {
             "path": "mods/Applied-Mekanistics-1.6.3.jar",
@@ -1298,30 +1287,17 @@
             "fileSize": 204494
         },
         {
-            "path": "mods/AsyncParticles-21.1.5.0-beta.1+1.21.1.jar",
+            "path": "mods/Re-Avaritia-neoforge-1.21.1-1.4.4-release.jar",
             "hashes": {
-                "sha1": "268133ec75ca1e9a91549f6e05dfd2cc32175cb2",
-                "sha512": "a55bf9d2164e6d00959b400fbe88c0b1ae25f8f37707c385871d34baf97a85240fc6f7c9cc44ce2d236cc3e11436d2e0f1e92c8fb63c33bcdd980be838e8eaa4"
+                "sha1": "05200f01a284db738bbed70fa876adf16b5aace4",
+                "sha512": "d7581d36c0108e63612e5cd49d1c6cea6529d85b21e8ed133f5ae02ede18576db72603eda4dd20540309fde72e9b384e0d8d340f9a82a9b8f0806cea64b50573"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9488/982/AsyncParticles-21.1.5.0-beta.1-1.21.1.jar",
-                "https://edge.forgecdn.net/files/9488/982/AsyncParticles-21.1.5.0-beta.1-1.21.1.jar",
-                "https://cdn.modrinth.com/data/c3onkd5k/versions/4fZjXXDy/AsyncParticles-21.1.5.0-beta.1%2B1.21.1.jar"
+                "https://mediafilez.forgecdn.net/files/9567/627/Re-Avaritia-neoforge-1.21.1-1.4.4-release.jar",
+                "https://edge.forgecdn.net/files/9567/627/Re-Avaritia-neoforge-1.21.1-1.4.4-release.jar",
+                "https://cdn.modrinth.com/data/QeB3NRC5/versions/RN6Eu9Y3/Re-Avaritia-neoforge-1.21.1-1.4.4-release.jar"
             ],
-            "fileSize": 1500066
-        },
-        {
-            "path": "mods/Re-Avaritia-neoforge-1.21.1-1.4.2-release.jar",
-            "hashes": {
-                "sha1": "97d344f2b455f96d2038a1f833eac6d7bc3dbbac",
-                "sha512": "cdea0ad05932415670d75066792a96808ea6c9eea1bf4033790669af3b022eb5426df0ff0df6eba72205624fd96a15e16a051711722ce7a9f626e091db10b0a4"
-            },
-            "downloads": [
-                "https://mediafilez.forgecdn.net/files/8838/599/Re-Avaritia-neoforge-1.21.1-1.4.2-release.jar",
-                "https://edge.forgecdn.net/files/8838/599/Re-Avaritia-neoforge-1.21.1-1.4.2-release.jar",
-                "https://cdn.modrinth.com/data/QeB3NRC5/versions/uY1x1LTC/Re-Avaritia-neoforge-1.21.1-1.4.2-release.jar"
-            ],
-            "fileSize": 3764805
+            "fileSize": 3786725
         },
         {
             "path": "mods/ysm-2.6.5-neoforge+mc1.21.1-release.jar",
@@ -1374,30 +1350,30 @@
             "fileSize": 156588
         },
         {
-            "path": "mods/enderio_conduit_opt-1.1.6-1.21.1.jar",
+            "path": "mods/enderio_conduit_opt-1.1.7-1.21.1.jar",
             "hashes": {
-                "sha1": "8425dc8913599764370e43792482b9ae830f06d7",
-                "sha512": "e9be01583bc16b95fa0571d6825d435232f2c5384e7365fce711e7aeaf1626b834fe9d40aaba2a6c3d91f12c144aa0963126a437641e5f845038975e3a841f18"
+                "sha1": "332309d0089cc2e1a9aa21747f0b82d81b270c34",
+                "sha512": "609d50cf138df5b31f018b2ca40fdbdea2fa829f6c9c253decc45e5ceec78ab322f066a543444ba291f57b0212badb276f4afa79c5c28bbb251ce1693f0ddc1d"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/8877/336/enderio_conduit_opt-1.1.6-1.21.1.jar",
-                "https://edge.forgecdn.net/files/8877/336/enderio_conduit_opt-1.1.6-1.21.1.jar",
-                "https://cdn.modrinth.com/data/SgW9mQeM/versions/ywdy6tkv/enderio_conduit_opt-1.1.6-1.21.1.jar"
+                "https://mediafilez.forgecdn.net/files/9569/720/enderio_conduit_opt-1.1.7-1.21.1.jar",
+                "https://edge.forgecdn.net/files/9569/720/enderio_conduit_opt-1.1.7-1.21.1.jar",
+                "https://cdn.modrinth.com/data/SgW9mQeM/versions/r86xhg9h/enderio_conduit_opt-1.1.7-1.21.1.jar"
             ],
-            "fileSize": 92636
+            "fileSize": 99727
         },
         {
-            "path": "mods/enderio-8.2.12-beta.jar",
+            "path": "mods/enderio-8.2.13-beta.jar",
             "hashes": {
-                "sha1": "4e1d16a227eb36a6ac16d9f615765480027b8e82",
-                "sha512": "c4415c1e835fa7eaf7f4528fd685412151968b092e9be91528add11dd981943ba6243eee41ff73923df64d59d8f907901cb006edcb5c02783e73ab656524c995"
+                "sha1": "2a2657c7e2119a033b7a867c6ccf07425ad677df",
+                "sha512": "65eda31febb8df44fdba7208e7222f408b416d913c8051f6d64570bb65ce0983caf69f1b2293aaea3b428efc8fc0f7e56bbd39f0dc0ebba917ae630f3260f5d0"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/8832/691/enderio-8.2.12-beta.jar",
-                "https://edge.forgecdn.net/files/8832/691/enderio-8.2.12-beta.jar",
-                "https://cdn.modrinth.com/data/49ZofO4f/versions/2bHl1dCW/enderio-8.2.12-beta.jar"
+                "https://mediafilez.forgecdn.net/files/9580/865/enderio-8.2.13-beta.jar",
+                "https://edge.forgecdn.net/files/9580/865/enderio-8.2.13-beta.jar",
+                "https://cdn.modrinth.com/data/49ZofO4f/versions/KUk8AN5v/enderio-8.2.13-beta.jar"
             ],
-            "fileSize": 6598496
+            "fileSize": 6676133
         },
         {
             "path": "mods/create-1.21.1-6.0.10.jar",
@@ -1450,17 +1426,17 @@
             "fileSize": 511818
         },
         {
-            "path": "mods/copycats-3.0.9+mc.1.21.1-neoforge.jar",
+            "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
             "hashes": {
-                "sha1": "74de17876c43f5f780bac478b9f9eb11e687b8d7",
-                "sha512": "432b5cde473976476b0729172710d32805576d0c3a5fd66d21f882d96cef0c4eef1b85e4e3a1a316e2adc473784b11e156b0265b0f62bcfd5b035a6ff7dfcc6e"
+                "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+                "sha512": "2487a341060483e670a9fe5f5b4994470c6a9b048c7be061451f859b1861eae4cd15dc75e693a4588942b7c07f56f67b689c8fc8a99de93cc8cf531536684c84"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/8822/348/copycats-3.0.9%2bmc.1.21.1-neoforge.jar",
-                "https://edge.forgecdn.net/files/8822/348/copycats-3.0.9%2bmc.1.21.1-neoforge.jar",
-                "https://cdn.modrinth.com/data/UT2M39wf/versions/bPYeUWZx/copycats-3.0.9%2Bmc.1.21.1-neoforge.jar"
+                "https://mediafilez.forgecdn.net/files/9504/789/copycats-3.0.11-mc.1.21.1-neoforge.jar",
+                "https://edge.forgecdn.net/files/9504/789/copycats-3.0.11-mc.1.21.1-neoforge.jar",
+                "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar"
             ],
-            "fileSize": 1799381
+            "fileSize": 1805121
         },
         {
             "path": "mods/create_power_loader-2.0.5-mc1.21.1.jar",
@@ -1561,6 +1537,19 @@
                 "https://cdn.modrinth.com/data/oWaK0Q19/versions/44pLdPGg/create-aeronautics-bundled-1.21.1-1.3.2.jar"
             ],
             "fileSize": 33123131
+        },
+        {
+            "path": "mods/create_cyber_goggles-1.21.1-8.8.0-neoforge.jar",
+            "hashes": {
+                "sha1": "e75bb52cd0e8539732d9505a5f2aff05ecce2896",
+                "sha512": "5e157623aac53c1a7155a6e1512822229e48e174058a34041c75cc62bb3d25d282fba8ccbc89c24873fd7e5fb1d591af7f9545c9280f7def2ac5a4f9d4b57aec"
+            },
+            "downloads": [
+                "https://mediafilez.forgecdn.net/files/9553/576/create_cyber_goggles-1.21.1-8.8.0-neoforge.jar",
+                "https://edge.forgecdn.net/files/9553/576/create_cyber_goggles-1.21.1-8.8.0-neoforge.jar",
+                "https://cdn.modrinth.com/data/TlQAWQCY/versions/TSuYI4my/create_cyber_goggles-1.21.1-8.8.0-neoforge.jar"
+            ],
+            "fileSize": 1189091
         },
         {
             "path": "mods/create-integrated-farming-1.4.3.jar",
@@ -1819,26 +1808,26 @@
             "fileSize": 143992
         },
         {
-            "path": "mods/sophisticatedcore-1.21.1-1.5.31.2460.jar",
+            "path": "mods/sophisticatedcore-1.21.1-1.5.35.2473.jar",
             "hashes": {
-                "sha1": "7b2457e2c11802f42383bb1863dd8b63c40456e1",
-                "sha512": "f4b5a00864b17c0b1ebb3de22cd4e759b015b79b1cc6f9644545aed0c1bef1471680711de59cac486eac4c1562b0c8eb4b688a26a5fd07b1dbc5983b25057d03"
+                "sha1": "6e480fff57d27aa20a9c3488419422ac707a5f14",
+                "sha512": "7c2ad552f973210a754c2791eaead92d302784859c0f01eefa21ca188bd0a993b433a5919cdb2ebba2a81f94573f8f9d4d0dc57812e0e967a24a94d3c4883e99"
             },
             "downloads": [
-                "https://cdn.modrinth.com/data/nmoqTijg/versions/jo2tOOfF/sophisticatedcore-1.21.1-1.5.31.2460.jar"
+                "https://cdn.modrinth.com/data/nmoqTijg/versions/FilyXPLY/sophisticatedcore-1.21.1-1.5.35.2473.jar"
             ],
-            "fileSize": 1845838
+            "fileSize": 1854505
         },
         {
-            "path": "mods/sophisticatedbackpacks-1.21.1-3.26.20.2244.jar",
+            "path": "mods/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
             "hashes": {
-                "sha1": "65cd49f3e37fa3ca3abc721a17f8fe68cd4cfe90",
-                "sha512": "b54a2afd4091ddcc5d0104502936dd0f9124a66bf60053a53c8675d7e75f844257b427e3eeb4e5b53fd1a0ec911add1e96506f279d36bf5074420fd586c800eb"
+                "sha1": "940e93e9eaaf7db50c308c2a849a471830f6c1ea",
+                "sha512": "1373f5cdf9093e9613c82d429b6670538bf0fa1a397f5cc1e5e807fca0debd77139de67764c111bc369eea4cc1a395bbd790ec337413353fd1c987b7d9376249"
             },
             "downloads": [
-                "https://cdn.modrinth.com/data/TyCTlI4b/versions/DY0e8WVr/sophisticatedbackpacks-1.21.1-3.26.20.2244.jar"
+                "https://cdn.modrinth.com/data/TyCTlI4b/versions/tJnK2DE1/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar"
             ],
-            "fileSize": 1264515
+            "fileSize": 1265683
         },
         {
             "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -2127,17 +2116,17 @@
             "fileSize": 50256
         },
         {
-            "path": "mods/randomoptimization-1.7.6-1.21.1.jar",
+            "path": "mods/randomoptimization-1.7.7-all-1.21.1.jar",
             "hashes": {
-                "sha1": "3a30da2687c3bde638250979ccda3a738ca7df5a",
-                "sha512": "27c1160d515cf7f0343ccd8ac68d5fb4a787defefd149b81194d5aa5e7c0a42010630e85a61b0a9463c3e9086227693619c2c0c91c8cb4838354022c1d14316c"
+                "sha1": "bacc7900b49dfbcb0a5ed9a9c1148f8be8120c93",
+                "sha512": "869f0088ad9007ff029c4272e4c07243fcb10b15aaa27bc9ba7a526227a442cc9b27a11759cc081b8312c5b2327abb3cfc66add38ee6cb29e8747865c7596ce4"
             },
             "downloads": [
-                "https://mediafilez.forgecdn.net/files/9332/647/randomoptimization-1.7.6-1.21.1.jar",
-                "https://edge.forgecdn.net/files/9332/647/randomoptimization-1.7.6-1.21.1.jar",
-                "https://cdn.modrinth.com/data/Mjoo9rPv/versions/yXlbLoFF/randomoptimization-1.7.6-1.21.1.jar"
+                "https://mediafilez.forgecdn.net/files/9573/840/randomoptimization-1.7.7-all-1.21.1.jar",
+                "https://edge.forgecdn.net/files/9573/840/randomoptimization-1.7.7-all-1.21.1.jar",
+                "https://cdn.modrinth.com/data/Mjoo9rPv/versions/5n7HtT4g/randomoptimization-1.7.7-all-1.21.1.jar"
             ],
-            "fileSize": 151767
+            "fileSize": 152216
         },
         {
             "path": "mods/AdvancedAE-1.6.12-1.21.1.jar",
@@ -2324,18 +2313,6 @@
             "fileSize": 1137276
         },
         {
-            "path": "mods/ftb-chunks-neoforge-2101.1.23.jar",
-            "hashes": {
-                "sha1": "a99a51ef8e413af26ee32c4d33a11526fccdd1d1",
-                "sha512": "78a48e8a1f789827836c88046ad0ce07e3eb5b29cc8c681c8d22a556308c0fe13fad66475535e9a810450b86f660db51f8c582dabdee026bd80e4ae959fbac89"
-            },
-            "downloads": [
-                "https://mediafilez.forgecdn.net/files/9374/151/ftb-chunks-neoforge-2101.1.23.jar",
-                "https://edge.forgecdn.net/files/9374/151/ftb-chunks-neoforge-2101.1.23.jar"
-            ],
-            "fileSize": 671413
-        },
-        {
             "path": "mods/continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
             "hashes": {
                 "sha1": "df5c0c092f4656277cb8f4f180c6260510665ee3",
@@ -2456,6 +2433,18 @@
             "fileSize": 6459
         },
         {
+            "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+            "hashes": {
+                "sha1": "216772b6278e0d99208517a9207721318903f1e5",
+                "sha512": "75e89a56bf0d6f2a61e83ceb31d5ebf40d3d7f7b9be342074fadf5c9b5de62d4b50c4c47801baec6598ff8384435e5eee8e72b5361eb8d6c996d5b39b086faa9"
+            },
+            "downloads": [
+                "https://mediafilez.forgecdn.net/files/9498/307/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+                "https://edge.forgecdn.net/files/9498/307/alltheleaks-1.1.16-1.21.1-neoforge.jar"
+            ],
+            "fileSize": 573753
+        },
+        {
             "path": "mods/ae2ct-1.21.1-1.1.1.jar",
             "hashes": {
                 "sha1": "2e425a9dc8891bdcd3b2914506d1bc33414b61be",
@@ -2516,6 +2505,30 @@
             "fileSize": 240791
         },
         {
+            "path": "mods/ftb-chunks-neoforge-2101.1.24.jar",
+            "hashes": {
+                "sha1": "f0d48143cc80918cf632a4c14c3ca3e974ed0457",
+                "sha512": "32863489f1cfc3d2e34a440e35cbf304e94cefa97b3575936439324f97f17a927115595c168b0343dc1f5db105c0717091a089a6c018dc25440e76494bbee2f0"
+            },
+            "downloads": [
+                "https://mediafilez.forgecdn.net/files/9594/476/ftb-chunks-neoforge-2101.1.24.jar",
+                "https://edge.forgecdn.net/files/9594/476/ftb-chunks-neoforge-2101.1.24.jar"
+            ],
+            "fileSize": 671431
+        },
+        {
+            "path": "mods/tacz_aero_compat-1.9.0.jar",
+            "hashes": {
+                "sha1": "75702ec0b229979dbbe1f91c2c6af998c8139cf0",
+                "sha512": "8b40578ff2d285c8311cfd4665e4b8e5cf558cd87c1682e1bbd77562e9532d331531b91a5068f20ef9cb21eca71265bef522dbd51dfbfb76c69bc48f6c7879d2"
+            },
+            "downloads": [
+                "https://mediafilez.forgecdn.net/files/9573/109/tacz_aero_compat-1.9.0.jar",
+                "https://edge.forgecdn.net/files/9573/109/tacz_aero_compat-1.9.0.jar"
+            ],
+            "fileSize": 265905
+        },
+        {
             "path": "mods/ExtendedAE-1.21-2.2.43-neoforge.jar",
             "hashes": {
                 "sha1": "fa23f057d44cd66c49271f7f0e503e5c9dd5bf14",
@@ -2526,6 +2539,18 @@
                 "https://edge.forgecdn.net/files/9391/213/ExtendedAE-1.21-2.2.43-neoforge.jar"
             ],
             "fileSize": 5913764
+        },
+        {
+            "path": "mods/AsyncParticles-21.1.5.0-beta.1+1.21.1.jar",
+            "hashes": {
+                "sha1": "6b340309278617457acfcac68fb240b8b6761474",
+                "sha512": "8b3543f4d0c4be44de3a087ce06e34343082a5366c86acd2a318b70c902646720e2d744a2346d0a968b3be459dced5945d2e6f16ab2e4d6851f36344eeb066d5"
+            },
+            "downloads": [
+                "https://mediafilez.forgecdn.net/files/9612/632/AsyncParticles-21.1.4.12-1.21.1.jar",
+                "https://edge.forgecdn.net/files/9612/632/AsyncParticles-21.1.4.12-1.21.1.jar"
+            ],
+            "fileSize": 1331770
         },
         {
             "path": "mods/oelib-neoforge-1.21.1-0.3.2.jar",
@@ -2672,18 +2697,6 @@
             "fileSize": 2468473
         },
         {
-            "path": "mods/alltheleaks-1.1.14-1.21.1-neoforge.jar",
-            "hashes": {
-                "sha1": "9466eee51e9af6d3dd65d1dc164cd8ea98df1fcc",
-                "sha512": "c05ce69c6dfeda67ddab3517ddc840251bab91dd4cd82eec084e796916af61bd2d660ab4a007e5b452d689b986e445bb8dfae359e04b5935d3ab45ee471d8e09"
-            },
-            "downloads": [
-                "https://mediafilez.forgecdn.net/files/9360/134/alltheleaks-1.1.14-1.21.1-neoforge.jar",
-                "https://edge.forgecdn.net/files/9360/134/alltheleaks-1.1.14-1.21.1-neoforge.jar"
-            ],
-            "fileSize": 565897
-        },
-        {
             "path": "mods/pipezlagfix-1.21.1-1.1.0.jar",
             "hashes": {
                 "sha1": "8e7cbec6bb5c4f31e6586a9c82b77f1ca6c4bf9d",
@@ -2768,6 +2781,6 @@
     ],
     "dependencies": {
         "minecraft": "1.21.1",
-        "neoforge": "21.1.265"
+        "neoforge": "21.1.266"
     }
 }

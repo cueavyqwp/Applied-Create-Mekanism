@@ -10,10 +10,10 @@
     },
     "fluid_input": {
         "amount": 1,
-        "fluid": "kubejs:chemical/diamond"
+        "fluid": "kubejs:fluid/diamond"
     },
     "fluid_output": {
         "amount": 1,
-        "id": "kubejs:chemical/diamond"
+        "id": "kubejs:fluid/diamond"
     }
 }
