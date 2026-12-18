@@ -69,7 +69,8 @@ ServerEvents.recipes(event => {
         S: "ae2:singularity",
     }).id("kjs/quantum_entangled_singularity")
     // 更合理的吸管
-    event.remove({ output: "createaddition:straw" })
+    // 还是不移除原有配方了
+    // event.remove({ output: "createaddition:straw" })
     event.custom(
         {
             type: "createaddition:rolling",
@@ -80,7 +81,8 @@ ServerEvents.recipes(event => {
             ],
             results: [
                 {
-                    id: "createaddition:straw"
+                    id: "createaddition:straw",
+                    count: 4
                 }
             ]
         }
