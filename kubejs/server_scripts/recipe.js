@@ -233,6 +233,15 @@ ServerEvents.recipes(event => {
     event.shapeless("simulated:creative_physics_staff", ["create_aeronautics_toolgun:creative_magnetic_gun"]).id("kjs/creative_magnetic_gun_to_creative_physics_staff")
     // ECO无限沙子资源存储矩阵
     event.shapeless("neoecoae:eco_infinite_sand_cell", ["neoecoae:eco_infinite_item_cell", "mekanism:ultimate_crushing_factory"]).id("kjs/eco_infinite_sand_cell")
+    // p2p还原
+    event.shapeless("ae2:me_p2p_tunnel", ["#kuebjs:p2p"]).id("kjs/p2p/back")
+    // p2p转换
+    event.shapeless("ae2:redstone_p2p_tunnel", ["#kuebjs:p2p", "minecraft:redstone"]).id("kjs/p2p/redstone")
+    event.shapeless("ae2:item_p2p_tunnel", ["#kuebjs:p2p", "#c:plates"]).id("kjs/p2p/item")
+    event.shapeless("ae2:fluid_p2p_tunnel", ["#kuebjs:p2p", "minecraft:copper_ingot"]).id("kjs/p2p/fluid")
+    event.shapeless("ae2:fe_p2p_tunnel", ["#kuebjs:p2p", "mekanism:ingot_steel"]).id("kjs/p2p/fe")
+    event.shapeless("ae2:light_p2p_tunnel", ["#kuebjs:p2p", "minecraft:torch"]).id("kjs/p2p/light")
+    event.shapeless("appmek:chemical_p2p_tunnel", ["#kuebjs:p2p", "mekanism:ingot_osmium"]).id("kjs/p2p/chemical")
     // 氮相关
     event.recipes.mekanism.chemical_infusing("2x kubejs:chemical/nitrogen_dioxide", "2x kubejs:chemical/nitrogen_monoxide", "1x mekanism:oxygen").id("kjs/nitrogen_dioxide")
     event.recipes.mekanism.chemical_infusing("2x kubejs:chemical/nitrogen_monoxide", "1x kubejs:chemical/nitrogen", "1x mekanism:oxygen").id("kjs/nitrogen_monoxide")

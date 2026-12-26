@@ -26,6 +26,7 @@
 !config/ftbultimine-client.snbt
 !config/ftbultimine-server.snbt
 !config/ftblibrary-client.snbt
+!config/lightspeed-common.toml
 !config/simulated-server.toml
 !config/ftbchunks-world.snbt
 !config/ModernUI/client.toml
@@ -38,7 +39,6 @@
 !config/create-server.toml
 !config/jei/jei-client.ini
 !config/tacz-client.toml
-!config/controlify.json
 !config/jade/jade.json
 !config/fml.toml
 

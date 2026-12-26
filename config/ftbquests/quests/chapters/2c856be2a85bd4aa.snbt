@@ -228,22 +228,5 @@
 			x: 3.0d
 			y: 0.0d
 		}
-		{
-			icon: {
-				components: {
-					"ftbquests:icon": "controlify:textures/gui/sprites/controllers/default.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "320E578987E7BDA6"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "26AE19057A7B0808"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -2.5d
-		}
 	]
 }

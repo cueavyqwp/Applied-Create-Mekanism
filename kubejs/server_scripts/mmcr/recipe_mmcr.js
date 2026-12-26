@@ -20,12 +20,25 @@ ServerEvents.recipes(event => {
     event.custom({
         type: "mmcr:machine_recipe",
         recipe_pool: "kubejs:virtual_dragon_space",
-        tick_time: 200,
+        tick_time: 100,
+        requirements: [
+            { type: "minecraft:item", io: "input", item: { item: "minecraft:wither_skeleton_skull" }, count: 3 },
+            { type: "minecraft:item", io: "input", item: { item: "minecraft:soul_sand" }, count: 4 },
+            { type: "neoforge:energy", io: "input", fe_per_tick: 10000 },
+            { type: "minecraft:item", io: "output", stack: { id: "minecraft:nether_star", count: 1 } },
+            { type: "minecraft:item", io: "output", stack: { id: "mysticalagradditions:withering_soul", count: 1 } }
+        ]
+    }).id("kjs/mmcr/nether_star")
+    event.custom({
+        type: "mmcr:machine_recipe",
+        recipe_pool: "kubejs:virtual_dragon_space",
+        tick_time: 80,
         requirements: [
             { type: "minecraft:item", io: "input", item: { item: "minecraft:dragon_egg" }, count: 1 },
             { type: "minecraft:item", io: "input", item: { item: "minecraft:end_crystal" }, count: 4 },
-            { type: "neoforge:energy", io: "input", fe_per_tick: 2000000 },
-            { type: "minecraft:item", io: "output", stack: { id: "draconicevolution:dragon_heart", count: 1 } }
+            { type: "neoforge:energy", io: "input", fe_per_tick: 12500 },
+            { type: "minecraft:item", io: "output", stack: { id: "draconicevolution:dragon_heart", count: 1 } },
+            { type: "minecraft:item", io: "output", stack: { id: "mysticalagriculture:dragon_egg_essence", count: 27 } }
         ]
     }).id("kjs/mmcr/dragon_heart")
     // 蒸汽机

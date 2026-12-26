@@ -20,7 +20,6 @@ ignore = (
     "colorwheel",
     "colorwheel_patcher",
     "configured",
-    "controlify",
     "continuity",
     "entityculling",
     "extremesoundmuffler",

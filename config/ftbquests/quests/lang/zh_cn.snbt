@@ -45,13 +45,6 @@
 		"基础速率: 100tick(5s)(与配方有关)"
 		"基础能耗: 与配方有关"
 	]
-	quest.273319FFDC54744A.quest_desc: [
-		"副手持有末影珍珠,保持瞄准状态"
-		"只要攻击过目标就可以辅助瞄准"
-		"(通过KubeJS实现,而且只需运行在服务端)"
-	]
-	quest.273319FFDC54744A.quest_subtitle: "背背背起了行囊"
-	quest.273319FFDC54744A.title: "辅助瞄准"
 	quest.27DCC67FB9C88DE5.quest_desc: [
 		"速度: 100mB/t"
 		"重水: 1mB/t"
@@ -81,18 +74,6 @@
 		"    8          10.00      100.00        256         256"
 		"[ \"参考: \", { \"text\": \"MC百科\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.mcmod.cn/item/545952.html\" } } ]"
 	]
-	quest.320E578987E7BDA6.quest_desc: [
-		"本整合包通过Controlify实现了部分的手柄支持"
-		"以及通过KubeJS做了与TaCZ的适配"
-		""
-		"其中还有一个辅助瞄准功能(键鼠也能用),条件如下:"
-		"1. 手持TaCZ枪械"
-		"2. 副手手持末影之眼"
-		"3. 处于瞄准状态"
-		"4. 已经攻击过目标一次"
-		"5. 目标未死亡"
-	]
-	quest.320E578987E7BDA6.quest_subtitle: "手柄玩Java版整合包?"
 	quest.3211D8430D216F5E.quest_desc: [
 		"你可以通过沉浸工程的蓝图来合成弹药"
 		"这使得弹药合成能够被自动化"
@@ -247,7 +228,6 @@
 	reward_table.13297E9713660803.title: "死亡不掉落"
 	task.00898C906568B8C8.title: "单位换算"
 	task.1CD549192916AFD5.title: "关闭死亡不掉落"
-	task.26AE19057A7B0808.title: "手柄支持"
 	task.592718E9CB9ADA4E.title: "开启死亡不掉落"
 	task.5B7C5E62236FFB8A.title: "FTB队伍"
 	task.5F8CEE7BB9A5FF2E.title: "光影"

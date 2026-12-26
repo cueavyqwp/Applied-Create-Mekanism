@@ -26,18 +26,6 @@
 		}
 		{
 			dependencies: ["3295C75B84A5BB89"]
-			id: "273319FFDC54744A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5A118BF5955FDF4E"
-				item: { count: 1, id: "minecraft:ender_eye" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["3295C75B84A5BB89"]
 			id: "3211D8430D216F5E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

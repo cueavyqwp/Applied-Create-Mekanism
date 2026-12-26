@@ -6,6 +6,20 @@ ServerEvents.tags("item", event => {
     event.add("c:clusters", "extendedae:entro_cluster")
     // 移除盈能水晶芽的clusters标签
     event.remove("c:clusters", bud)
+    // p2p
+    event.add("kuebjs:p2p", [
+        "ae2:me_p2p_tunnel",
+        "ae2:redstone_p2p_tunnel",
+        "ae2:item_p2p_tunnel",
+        "ae2:fluid_p2p_tunnel",
+        "ae2:fe_p2p_tunnel",
+        "ae2:light_p2p_tunnel",
+        "appmek:chemical_p2p_tunnel"
+    ])
+    event.add("ae2:p2p_attunements/item_p2p_tunnel", [
+        "minecraft:barrel",
+        "immersiveengineering:wooden_barrel"
+    ])
 })
 
 ServerEvents.tags("block", event => {
